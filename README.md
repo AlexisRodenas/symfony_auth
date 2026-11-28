@@ -1,5 +1,7 @@
 # Symfony Auth
 
+[![Tests](https://github.com/AlexisRodenas/symfony_auth/actions/workflows/tests.yml/badge.svg)](https://github.com/AlexisRodenas/symfony_auth/actions/workflows/tests.yml)
+
 🇬🇧 [English](#english) · 🇫🇷 [Français](#français)
 
 ---
@@ -16,7 +18,7 @@ Built during my web developer training (2023).
 - Passwords hashed with the Symfony password hasher (`auto` algorithm).
 - Login form handled by a custom authenticator (`AbstractLoginFormAuthenticator`) with a CSRF token, redirect to the page the user was trying to reach.
 - Logout, and a menu that changes when the user is logged in.
-- Functional tests with PHPUnit and the Symfony test client.
+- Functional tests with PHPUnit and the Symfony test client, run by GitHub Actions on every push.
 
 ### Stack
 
@@ -62,7 +64,7 @@ Réalisé pendant ma formation de développeur web (2023).
 - Mots de passe hachés avec le password hasher de Symfony (algorithme `auto`).
 - Connexion gérée par un authenticator sur mesure (`AbstractLoginFormAuthenticator`) avec jeton CSRF, et retour vers la page demandée.
 - Déconnexion, et menu qui change selon que l'utilisateur est connecté ou non.
-- Tests fonctionnels avec PHPUnit et le client de test Symfony.
+- Tests fonctionnels avec PHPUnit et le client de test Symfony, lancés par GitHub Actions à chaque push.
 
 ### Technologies
 
